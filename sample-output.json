@@ -1,0 +1,171 @@
+{
+  "exam_metadata": {
+    "exam_name": "Computer Science Lab Examination",
+    "semester": "S6",
+    "department": "Computer Science & Engineering",
+    "academic_year": "2024-25"
+  },
+  "examiners": {
+    "internal": [
+      { "id": "INT001", "name": "Dr. John Smith" },
+      { "id": "INT002", "name": "Prof. Sarah Johnson" },
+      { "id": "INT003", "name": "Dr. Michael Brown" },
+      { "id": "INT004", "name": "Prof. Emily Davis" },
+      { "id": "INT005", "name": "Dr. Robert Wilson" },
+      { "id": "INT006", "name": "Prof. Lisa Anderson" }
+    ],
+    "external": [
+      { "id": "EXT001", "name": "Dr. James Taylor" },
+      { "id": "EXT002", "name": "Prof. Maria Garcia" },
+      { "id": "EXT003", "name": "Dr. David Martinez" },
+      { "id": "EXT004", "name": "Prof. Jennifer Lee" },
+      { "id": "EXT005", "name": "Dr. William Clark" }
+    ]
+  },
+  "schedule": [
+    {
+      "date": "15-01-25",
+      "lab": "Computer Lab 1",
+      "slots": [
+        {
+          "time": "09:30 am - 12:30 pm",
+          "session": "forenoon",
+          "capacity": 13,
+          "register_numbers": ["KTU2021CS001", "KTU2021CS002", "KTU2021CS003", "KTU2021CS004", "KTU2021CS005", "KTU2021CS006", "KTU2021CS007", "KTU2021CS008", "KTU2021CS009", "KTU2021CS010", "KTU2021CS011", "KTU2021CS012", "KTU2021CS013"]
+        },
+        {
+          "time": "01:30 pm - 04:30 pm",
+          "session": "afternoon",
+          "capacity": 12,
+          "register_numbers": ["KTU2021CS014", "KTU2021CS015", "KTU2021CS016", "KTU2021CS017", "KTU2021CS018", "KTU2021CS019", "KTU2021CS020", "KTU2021CS021", "KTU2021CS022", "KTU2021CS023", "KTU2021CS024", "KTU2021CS025"]
+        }
+      ]
+    },
+    {
+      "date": "15-01-25",
+      "lab": "Computer Lab 2",
+      "slots": [
+        {
+          "time": "09:30 am - 12:30 pm",
+          "session": "forenoon",
+          "capacity": 13,
+          "register_numbers": ["KTU2021CS026", "KTU2021CS027", "KTU2021CS028", "KTU2021CS029", "KTU2021CS030", "KTU2021CS031", "KTU2021CS032", "KTU2021CS033", "KTU2021CS034", "KTU2021CS035", "KTU2021CS036", "KTU2021CS037", "KTU2021CS038"]
+        },
+        {
+          "time": "01:30 pm - 04:30 pm",
+          "session": "afternoon",
+          "capacity": 12,
+          "register_numbers": ["KTU2021CS039", "KTU2021CS040", "KTU2021CS041", "KTU2021CS042", "KTU2021CS043", "KTU2021CS044", "KTU2021CS045", "KTU2021CS046", "KTU2021CS047", "KTU2021CS048", "KTU2021CS049", "KTU2021CS050"]
+        }
+      ]
+    },
+    {
+      "date": "15-01-25",
+      "lab": "Computer Lab 3",
+      "slots": [
+        {
+          "time": "09:30 am - 12:30 pm",
+          "session": "forenoon",
+          "capacity": 13,
+          "register_numbers": ["KTU2021CS051", "KTU2021CS052", "KTU2021CS053", "KTU2021CS054", "KTU2021CS055", "KTU2021CS056", "KTU2021CS057", "KTU2021CS058", "KTU2021CS059", "KTU2021CS060", "KTU2021CS061", "KTU2021CS062", "KTU2021CS063"]
+        },
+        {
+          "time": "01:30 pm - 04:30 pm",
+          "session": "afternoon",
+          "capacity": 12,
+          "register_numbers": ["KTU2021CS064", "KTU2021CS065", "KTU2021CS066", "KTU2021CS067", "KTU2021CS068", "KTU2021CS069", "KTU2021CS070", "KTU2021CS071", "KTU2021CS072", "KTU2021CS073", "KTU2021CS074", "KTU2021CS075"]
+        }
+      ]
+    },
+    {
+      "date": "15-01-25",
+      "lab": "Computer Lab 4",
+      "slots": [
+        {
+          "time": "09:30 am - 12:30 pm",
+          "session": "forenoon",
+          "capacity": 13,
+          "register_numbers": ["KTU2021CS076", "KTU2021CS077", "KTU2021CS078", "KTU2021CS079", "KTU2021CS080", "KTU2021CS081", "KTU2021CS082", "KTU2021CS083", "KTU2021CS084", "KTU2021CS085", "KTU2021CS086", "KTU2021CS087", "KTU2021CS088"]
+        },
+        {
+          "time": "01:30 pm - 04:30 pm",
+          "session": "afternoon",
+          "capacity": 12,
+          "register_numbers": ["KTU2021CS089", "KTU2021CS090", "KTU2021CS091", "KTU2021CS092", "KTU2021CS093", "KTU2021CS094", "KTU2021CS095", "KTU2021CS096", "KTU2021CS097", "KTU2021CS098", "KTU2021CS099", "KTU2021CS100"]
+        }
+      ]
+    },
+    {
+      "date": "15-01-25",
+      "lab": "Computer Lab 5",
+      "slots": [
+        {
+          "time": "09:30 am - 12:30 pm",
+          "session": "forenoon",
+          "capacity": 13,
+          "register_numbers": ["KTU2021CS101", "KTU2021CS102", "KTU2021CS103", "KTU2021CS104", "KTU2021CS105", "KTU2021CS106", "KTU2021CS107", "KTU2021CS108", "KTU2021CS109", "KTU2021CS110", "KTU2021CS111", "KTU2021CS112", "KTU2021CS113"]
+        },
+        {
+          "time": "01:30 pm - 04:30 pm",
+          "session": "afternoon",
+          "capacity": 12,
+          "register_numbers": ["KTU2021CS114", "KTU2021CS115", "KTU2021CS116", "KTU2021CS117", "KTU2021CS118", "KTU2021CS119", "KTU2021CS120", "KTU2021CS121", "KTU2021CS122", "KTU2021CS123", "KTU2021CS124", "KTU2021CS125"]
+        }
+      ]
+    },
+    {
+      "date": "16-01-25",
+      "lab": "Computer Lab 1",
+      "slots": [
+        {
+          "time": "09:30 am - 12:30 pm",
+          "session": "forenoon",
+          "capacity": 13,
+          "register_numbers": ["KTU2021CS126", "KTU2021CS127", "KTU2021CS128", "KTU2021CS129", "KTU2021CS130", "KTU2021CS131", "KTU2021CS132", "KTU2021CS133", "KTU2021CS134", "KTU2021CS135", "KTU2021CS136", "KTU2021CS137", "KTU2021CS138"]
+        },
+        {
+          "time": "01:30 pm - 04:30 pm",
+          "session": "afternoon",
+          "capacity": 12,
+          "register_numbers": ["KTU2021CS139", "KTU2021CS140", "KTU2021CS141", "KTU2021CS142", "KTU2021CS143", "KTU2021CS144", "KTU2021CS145", "KTU2021CS146", "KTU2021CS147", "KTU2021CS148", "KTU2021CS149", "KTU2021CS150"]
+        }
+      ]
+    },
+    {
+      "date": "16-01-25",
+      "lab": "Computer Lab 2",
+      "slots": [
+        {
+          "time": "09:30 am - 12:30 pm",
+          "session": "forenoon",
+          "capacity": 13,
+          "register_numbers": ["KTU2021CS151", "KTU2021CS152", "KTU2021CS153", "KTU2021CS154", "KTU2021CS155", "KTU2021CS156", "KTU2021CS157", "KTU2021CS158", "KTU2021CS159", "KTU2021CS160", "KTU2021CS161", "KTU2021CS162", "KTU2021CS163"]
+        },
+        {
+          "time": "01:30 pm - 04:30 pm",
+          "session": "afternoon",
+          "capacity": 12,
+          "register_numbers": ["KTU2021CS164", "KTU2021CS165", "KTU2021CS166", "KTU2021CS167", "KTU2021CS168", "KTU2021CS169", "KTU2021CS170", "KTU2021CS171", "KTU2021CS172", "KTU2021CS173", "KTU2021CS174", "KTU2021CS175"]
+        }
+      ]
+    },
+    {
+      "date": "16-01-25",
+      "lab": "Computer Lab 3",
+      "slots": [
+        {
+          "time": "09:30 am - 12:30 pm",
+          "session": "forenoon",
+          "capacity": 13,
+          "register_numbers": ["KTU2021CS176", "KTU2021CS177", "KTU2021CS178", "KTU2021CS179", "KTU2021CS180", "KTU2021CS181", "KTU2021CS182", "KTU2021CS183", "KTU2021CS184", "KTU2021CS185", "KTU2021CS186", "KTU2021CS187", "KTU2021CS188"]
+        },
+        {
+          "time": "01:30 pm - 04:30 pm",
+          "session": "afternoon",
+          "capacity": 12,
+          "register_numbers": ["KTU2021CS189", "KTU2021CS190", "KTU2021CS191", "KTU2021CS192", "KTU2021CS193", "KTU2021CS194", "KTU2021CS195", "KTU2021CS196", "KTU2021CS197", "KTU2021CS198", "KTU2021CS199", "KTU2021CS200"]
+        }
+      ]
+    }
+  ]
+}
